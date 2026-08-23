@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">MDM_Mobile</string>
+    <string name="camera_blocker_message">Bạn đang ở trong văn phòng công ty.\nVì lý do an ninh, camera của thiết bị không thể sử dụng!</string>
+    <string name="mdm_service_notification_title">MDM Mobile</string>
+    <string name="mdm_service_notification_content">MDM đang hoạt động...</string>
+    <string name="mdm_service_channel_name">MDM Service Channel</string>
+    <string name="camera_status_unknown">Camera: CHƯA XÁC ĐỊNH</string>
+    <string name="camera_status_locked">Camera: ĐANG BỊ KHÓA</string>
+    <string name="camera_status_open">Camera: ĐANG MỞ</string>
+    <string name="log_camera_locked">IN - Camera bị khóa lúc %s</string>
+    <string name="log_camera_open">OUT - Camera mở lúc %s</string>
+    <string name="error_fetch_fcm_token">Không thể lấy FCM Token</string>
+    <string name="error_missing_info">Vui lòng điền đầy đủ thông tin</string>
+    <string name="error_registration_failed">Đăng ký thất bại: %s</string>
+    <string name="registration_success">Đăng ký thành công!</string>
+    <string name="hint_employee_code">Mã nhân viên</string>
+    <string name="hint_employee_name">Tên nhân viên</string>
+    <string name="text_fetching_fcm_token">Đang lấy FCM token...</string>
+    <string name="btn_register">Đăng ký thiết bị</string>
+    <string name="text_device_id">Device ID (FCM Token): %s</string>
+    <string name="text_employee_info">Nhân viên: %s (%s)</string>
+    <string name="text_mdm_service_active">MDM Service is active</string>
+    <string name="text_location_status">Location: ...</string>
+    <string name="text_websocket_status">WebSocket: ...</string>
+</resources>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EntityFramework.Core/EntityFramework.Core.csproj" />
+  <Project Path="OpenMDM_API/OpenMDM_API.csproj" />
+</Solution>
