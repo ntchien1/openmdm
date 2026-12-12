@@ -10,7 +10,7 @@ import java.net.URL;
 
 public class ApiClient {
     private static final String TAG = "ApiClient";
-    private static final String BASE_URL = "http://10.0.2.2:5216/api"; // đổi thành URL server của bạn
+    private static final String BASE_URL = "https://mdm-api.ddns.net/api"; // đổi thành URL server của bạn
 
     public interface ApiCallback {
         void onSuccess();
@@ -21,16 +21,17 @@ public class ApiClient {
     public static void registerDevice(String employeeName, String employeeCode, String fcmToken, ApiCallback callback) {
         new Thread(() -> {
             try {
-                URL url = new URL(BASE_URL + "/devices/register");
+                URL url = new URL(BASE_URL + "/mdm/register-device");
                 HttpURLConnection conn = (HttpURLConnection) url.openConnection();
                 conn.setRequestMethod("POST");
                 conn.setRequestProperty("Content-Type", "application/json");
                 conn.setDoOutput(true);
 
                 JSONObject json = new JSONObject();
-                json.put("employeeName", employeeName);
-                json.put("employeeCode", employeeCode);
-                json.put("deviceToken", fcmToken);
+                json.put("fullName", employeeName);
+                json.put("employeeId", employeeCode);
+                json.put("deviceId", fcmToken);
+                json.put("deviceModel", "IPHONE");
 
                 OutputStream os = conn.getOutputStream();
                 os.write(json.toString().getBytes("UTF-8"));

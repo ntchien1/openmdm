@@ -19,8 +19,8 @@ public class MDMService extends Service {
     public static final String ACTION_STATUS_CHANGED = "com.example.mdm_mobile.ACTION_STATUS_CHANGED";
     public static final String EXTRA_STATUS = "extra_status";
     private static final String CHANNEL_ID = "MDM_SERVICE_CHANNEL";
-    private static final String BASE_URL = "http://10.0.2.2:5216/mdmhub";
-    
+    private static final String BASE_URL = "https://mdm-api.ddns.net/mdmhub";
+
     private SignalRClient signalRClient;
 
     @Override
